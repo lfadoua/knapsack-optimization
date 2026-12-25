@@ -1,0 +1,8 @@
+[project]
+name = "knapsack-optimization-streamlit"
+version = "0.1.0"
+description = "Interactive Streamlit app for 0/1 and fractional knapsack optimization."
+requires-python = ">=3.11"
+dependencies = [
+    "streamlit>=1.45.0",
+]
